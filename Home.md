@@ -1,1 +1,1 @@
-Welcome to the voedger-proto wiki!
+- [Epics](https://github.com/untillpro/voedger-proto/issues?q=is%3Aopen+is%3Aissue+label%3Akind%2Fepic)
